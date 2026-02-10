@@ -1,0 +1,7 @@
+# Local validation artifacts
+output/
+.syslibs/
+
+# Common local files
+.DS_Store
+*.log
